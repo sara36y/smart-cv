@@ -1,6 +1,6 @@
 pair_id,kp_a,kp_b,good_matches,stitched,time_sec,output,shape
-000002,574,4119,4,FAILED,0.86,,
-000003,380,378,217,OK,0.94,\outputs\panorama_002.jpg,545x532
-000004,553,430,33,OK,1.24,\outputs\panorama_003.jpg,1672x1183
-000005,1415,465,12,OK,1.03,outputs\panorama_004.jpg,972x512
-000006,1423,1461,348,OK,1.27,outputs\panorama_005.jpg,1065x970
+000002,574,4119,4,FAILED,0.15,,
+000003,380,378,217,OK,0.19,outputs/panorama_002.jpg,545x532
+000004,553,430,33,OK,0.22,outputs/panorama_003.jpg,1672x1183
+000005,1415,465,12,OK,0.13,outputs/panorama_004.jpg,972x512
+000006,1423,1461,348,OK,0.16,outputs/panorama_005.jpg,1065x970
